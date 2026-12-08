@@ -30,7 +30,7 @@ const WHATS = wa("Olá! Vim pelo site da Clímax e gostaria de um orçamento.");
 const PHONE = "(47) 99915-4583";
 const INSTA = "https://www.instagram.com/climaxarcondicionados/";
 
-const services = [
+const services: [string, string, string][] = [
   ["Instalação de ar-condicionado", "Instalação completa e segura de split e outros modelos, com posicionamento correto das unidades e acabamento caprichado.", "Olá! Gostaria de um orçamento para INSTALAÇÃO de ar-condicionado."],
   ["Manutenção preventiva", "Revisão periódica que evita defeitos, mantém o aparelho gelando e reduz o consumo de energia.", "Olá! Gostaria de um orçamento para MANUTENÇÃO de ar-condicionado."],
   ["Limpeza de ar-condicionado", "Limpeza de filtros, serpentinas e bandeja. Acaba com o mau cheiro e devolve a força do vento gelado.", "Olá! Gostaria de um orçamento para LIMPEZA de ar-condicionado."],
